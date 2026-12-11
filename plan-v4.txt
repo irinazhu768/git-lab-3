@@ -1,0 +1,2 @@
+План роботи: stash, cherry-pick, amend, revert, тег, rebase -i.
+Виконала: Жуковська Ірина
